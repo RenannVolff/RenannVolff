@@ -1,7 +1,7 @@
 # Olá, eu sou o Renann Felipe Volff 👋
 
-### Database Administrator & Full Stack Developer
-Especialista em administração de dados e arquitetura de sistemas escaláveis.
+### Software Engineer | Database Administrator & Full Stack Developer
+Engenheiro de Software especializado em administração de dados, arquitetura de sistemas escaláveis e com foco crescente em **Cibersegurança**.
 
 ---
 
@@ -11,23 +11,26 @@ Especialista em administração de dados e arquitetura de sistemas escaláveis.
 * **Gestão & Operação:** HeidiSQL (Daily work), DBeaver.
 * **Engines:** MySQL, PostgreSQL, MongoDB.
 * **ORM/Query Builders:** Prisma ORM, TypeORM.
-* **Expertise:** Otimização de queries, modelagem de dados, segurança da informação (CIA Triad) e integridade referencial.
+* **Expertise:** Otimização de queries, modelagem relacional, integridade referencial e alta disponibilidade.
 
 ### 💻 Desenvolvimento Full Stack
 * **Backend:** Node.js, NestJS, TypeScript.
 * **Frontend:** Next.js, React.js.
 * **Outras Linguagens:** Java, PHP (Laravel), Python.
-* **Ferramentas:** Postman, Git, Docker.
+* **Infra & Ferramentas:** Docker, Git, Postman, Linux.
+
+### 🛡️ Cibersegurança (Novo Foco)
+* **Segurança de Dados & Aplicações:** Aplicação da Tríade CIA, controle de acesso, auditoria de dados, boas práticas de desenvolvimento seguro e proteção de infraestrutura.
 
 ---
 
 ## 📝 Sobre Mim / About Me
 
 **PT-BR:**
-Atuo como Database Administrator (DBA) e Desenvolvedor Full Stack. Unindo o domínio de infraestrutura de dados com tecnologias modernas como Node.js e Next.js, foco em construir soluções onde a performance do banco de dados e a escalabilidade do código caminham juntas.
+Bacharel em Engenharia de Software, atuo como Database Administrator (DBA) e Desenvolvedor Full Stack. Uno o domínio em infraestrutura de dados e criação de sistemas modernos (Node.js, NestJS, Next.js) com uma nova frente de especialização em **Cibersegurança**, garantindo aplicações escaláveis, íntegras e protegidas de ponta a ponta.
 
 **EN:**
-I work as a Database Administrator (DBA) and Full Stack Developer. Combining data infrastructure expertise with modern technologies like Node.js and Next.js, I focus on building solutions where database performance and code scalability go hand in hand.
+Bachelor in Software Engineering, working as a Database Administrator (DBA) and Full Stack Developer. I combine expertise in data infrastructure and modern system architecture (Node.js, NestJS, Next.js) with an expanding focus on **Cybersecurity**, delivering scalable, reliable, and secure end-to-end solutions.
 
 ---
 
